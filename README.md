@@ -20,9 +20,9 @@ PostgreSQL schema built with Alembic migrations, JWT auth with rotating refresh 
 strict per-tenant isolation, a **Postgres-backed job queue** (`FOR UPDATE SKIP LOCKED`)
 with retries and backoff, SQL aggregations, and 128 integration tests against a real database.
 
-> **Live demo:** **[karimul-job-tracker.onrender.com](https://karimul-job-tracker.onrender.com)**. Click **“Try the demo”**
-> to get a private, pre-filled account. No sign-up needed. The website and the API run on Render's free
-> tier, so the first visit after a quiet spell can take about a minute while they wake up.
+> **Live demo:** **[karimul-job-tracker.vercel.app](https://karimul-job-tracker.vercel.app)**. Click **“Try the demo”**
+> to get a private, pre-filled account. No sign-up needed. The website runs on Vercel and the API on
+> Render's free tier, so the first visit after a quiet spell can take about a minute while the API wakes up.
 
 | Kanban board | AI match analysis |
 |---|---|
